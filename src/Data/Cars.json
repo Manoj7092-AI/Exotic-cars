@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "BMW",
+    "model": "X5",
+    "image": "https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=800&q=80",
+    "price": "400,200",
+    "topSpeed": "243 km/h",
+    "description": "The BMW X5 is a mid-size luxury SUV. It perfectly combines elegant design with sporty dynamics and versatility."
+  },
+  {
+    "id": 2,
+    "name": "Audi",
+    "model": "A4",
+    "image": "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=800&q=80",
+    "price": "400,300",
+    "topSpeed": "210 km/h",
+    "description": "The Audi A4 is a line of compact executive cars. It features a high-class interior, advanced technology, and a smooth ride."
+  },
+  {
+    "id": 3,
+    "name": "Tesla",
+    "model": "Model S",
+    "image": "https://images.unsplash.com/photo-1560958089-b8a1929cea89?auto=format&fit=crop&w=800&q=80",
+    "price": "4000,990",
+    "topSpeed": "322 km/h",
+    "description": "The Tesla Model S is an all-electric five-door liftback. It boasts incredible acceleration, long range, and futuristic autonomous features."
+  }
+]
